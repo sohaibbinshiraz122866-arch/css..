@@ -1,0 +1,31 @@
+*{
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+h2, p{
+  text-align: center;
+  
+}
+#banner{
+  background: whitesmoke;
+}
+#banner .row{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+}
+#banner .row a p{
+  font-size: 15px;
+  color: black;
+}
+#banner .row a:hover {
+transform: translateY();
+box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+
+}
